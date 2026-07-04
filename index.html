@@ -2,26 +2,61 @@
 <html>
     <head>
         <title>First Webpage</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
         <link rel="stylesheet" href="style.css"/>
     </head>
-    <body>
-         <header>
-            <h1>Madge's Learning Journal - Experiment Branch</h1>
-<nav> 
-    <ul>
-        <li>Home</li>
-        <li>About</li>
-        <li>Contact</li>
-       </ul>  
-    </nav>
-</header>
+   <body>
+    <header class="bg-dark text-white p-3">
+        <h1 class="display-5">Madge's Learning Journal</h1>
+        <nav>
+            <ul class="nav mt-2">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
-    <section>
-      <h2>About Me</h2>
-      <p>My name is Madge. I am transitioning from healthcare into tech.</p>
-     <p> I am currently studying at Zuitt Bootcamp.</p>
-</section>
+<main class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <section class="card p-4 mb-4">
+                <h2>About Me</h2>
+                <p>My name is Madge. I am transitioning from healthcare into tech.</p>
+                <p>I am currently studying at Zuitt Bootcamp.</p>
+            </section>
+        </div>
+        <div class="col-12">
+            <section class="card p-4 mb-4">
+                <h2>What am I learning?</h2>
+                <ul>
+                    <li>Git and version control</li>
+                    <li>HTML structure and semantic tags</li>
+                    <li>CSS styling</li>
+                    <li>JavaScript</li>
+                </ul>
+            </section>
+        </div>
+        <div class="col-12">
+            <section class="card p-4 mb-4">
+                <h2>Contact Me</h2>
+                <form>
+                    <label>First Name:</label>
+                    <input type="text" class="form-control mb-2"/>
+                    <label>Email:</label>
+                    <input type="email" class="form-control mb-2"/>
+                    <button class="btn btn-dark">Submit</button>
+                </form>
+            </section>
+        </div>
+    </div>
+</main>
 
 <section>
     <h2>What am I learning?</h2>
